@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-22 -22 344 344" width="512" height="512" role="img" aria-label="Bandmate">
+<rect x="-22" y="-22" width="344" height="344" rx="82" fill="#E7B8C3"/>
+<ellipse cx="118" cy="140" rx="78" ry="44" transform="rotate(-28 118 140)" fill="none" stroke="#1E2A44" stroke-width="16"/>
+<ellipse cx="182" cy="160" rx="78" ry="44" transform="rotate(28 182 160)" fill="none" stroke="#F8F5F6" stroke-width="16"/>
+<path d="M22 150 L120 150 L132 122 L148 178 L160 132 L168 150 L278 150" fill="none" stroke="#E7B8C3" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 150 L120 150 L132 122 L148 178 L160 132 L168 150 L278 150" fill="none" stroke="#1E2A44" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
